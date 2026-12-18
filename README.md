@@ -28,7 +28,7 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.3.0
+Talimat sürümü: 1.4.0
 Paket sürümü: 0.12.0-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
@@ -58,7 +58,7 @@ Bu adımda anahtar kullanılmaz.
 **Karşılaştır** (`ana.alt.yama`, sayı sayı):
 
 - `-beta` ekli bir sürüm, aynı numaranın eksiz hâlinden eskidir
-  (0.12.0-beta < 0.11.0).
+  (1.0.0-beta < 1.0.0).
 
 **Karar:**
 
@@ -105,7 +105,7 @@ Klonlama yapılamazsa dur ve nedenini anahtarı göstermeden söyle:
 
 Açılan klasör `~/workspace/katip-kurulum/katip/` olur. İçinde
 `KURULUM.md`, `MANIFESTO.md`, `KATIP-KULLANIM-KILAVUZU.md`,
-`KATIP-ORNEKLER.md` ve `katip-` ile başlayan 9 klasör bulunur.
+`KATIP-ORNEKLER.md` ve `katip-` ile başlayan yetenek klasörleri bulunur.
 
 ## 2. Paketi doğrula
 
@@ -114,8 +114,9 @@ Açılan klasör `~/workspace/katip-kurulum/katip/` olur. İçinde
 - "Sürüm:" satırı 0. adımdaki yeni sürümle aynı olmalı. Farklıysa
   kurma; kullanıcıya iki sürümü söyle.
 
-- "Yetenek sayısı" 9 olmalı ve "Yetenekler" listesindeki 9 klasör
-  açılan pakette bulunmalı.
+- "Yetenekler" listesindeki her klasör açılan pakette bulunmalı ve
+  sayısı "Yetenek sayısı" satırıyla aynı olmalı. Sayı ve adlar her
+  sürümde manifestodan okunur; bu talimatta sabit değildir.
 - "Dosyalar" listesindeki her dosya pakette bulunmalı. `.git` klasörü
   sayılmaz.
 - Her yetenek klasöründe `SKILL.md` ve `skill.yaml` bulunmalı.
@@ -124,13 +125,23 @@ Eksik varsa kurma; neyin eksik olduğunu kullanıcıya söyle.
 
 ## 3. Yetenekleri yerleştir
 
-Güncellemeyse önce `~/workspace/custom-skills/` altındaki, paketteki 9
-klasörle aynı adı taşıyan klasörleri kaldır; böylece yeni sürümde
-silinmiş dosyalar geride kalmaz. Yedek alma: her sürüm paket deposunda
-durur.
+Güncellemeyse önce eski kurulumu kaldır:
 
-Sonra 9 yetenek klasörünü alt klasörleriyle (`basvurular/`, `sablonlar/`,
-`testler/`) birlikte kopyala:
+1. Kurulu manifestonun (`~/workspace/katip/MANIFESTO.md`) "Yetenekler"
+   listesini oku. Kurulu manifesto yoksa listeyi
+   `~/workspace/custom-skills/` altındaki `katip-*` klasörlerinden çıkar
+   ve kaldırmadan önce kullanıcıya göster.
+2. Bu listedeki ve yeni paketin "Yetenekler" listesindeki her klasörü
+   `~/workspace/custom-skills/` altından kaldır. Böylece yeni sürümde
+   kaldırılan yetenekler ve silinen dosyalar geride kalmaz. İki listede
+   de olmayan klasörlere dokunma; kullanıcının kendi yeteneği olabilir.
+3. `~/workspace/katip/` klasörünü kaldır; yalnızca paket belgelerini
+   tutar.
+
+Yedek alma: her sürüm paket deposunda durur.
+
+Sonra paketteki yetenek klasörlerini alt klasörleriyle birlikte ve
+belgeleri kopyala:
 
 ```bash
 mkdir -p ~/workspace/custom-skills ~/workspace/katip
@@ -148,19 +159,25 @@ yeniden yazma, özetleme veya birleştirme.
 
 ## 4. Kurulumu doğrula
 
-1. `~/workspace/custom-skills/` altında 9 `katip-*` klasörünün ve
-   manifestonun "Dosyalar" listesindeki `katip-` ile başlayan 41
-   dosyanın bulunduğunu kontrol et.
+1. Manifestonun "Yetenekler" listesindeki her klasörün ve "Dosyalar"
+   listesindeki `katip-` ile başlayan her dosyanın
+   `~/workspace/custom-skills/` altında bulunduğunu kontrol et.
 2. Yetenek aramasında `katip_instagram_sistemi` yeteneğinin
    bulunduğunu kontrol et.
-3. `~/workspace/katip-kurulum/` geçici klasörünü sil.
+3. Güncellemede yeni manifestoda "Kaldırılan yetenekler" listesi doluysa
+   kullanıcının zamanlanmış görevlerini oku. Kaldırılan bir yeteneğin
+   adını kullanan görev varsa kullanıcıya göster ve yeni adla
+   güncellemek için onay iste. Onay olmadan görevi değiştirme.
+4. `~/workspace/katip-kurulum/` geçici klasörünü sil.
 
 ## 5. Kullanıcıya bildir
 
 Kısa bir mesajla şunları söyle:
 
-- Yeni kurulumda: "Kâtip 0.12.0-beta kuruldu; 9 yetenek hazır."
-  Güncellemede: "Kâtip X sürümünden 0.12.0-beta sürümüne güncellendi."
+- Yeni kurulumda: "Kâtip Y kuruldu; N yetenek hazır." (Y paket
+  sürümü, N manifestodaki yetenek sayısı)
+  Güncellemede: "Kâtip X sürümünden Y sürümüne güncellendi." Eklenen
+  veya kaldırılan yetenek varsa adlarını da söyle.
 - Güncellemede: "Yetenek dosyalarında elle yaptığınız değişiklikler
   varsa yeni sürümle değişti; Muse'un hafızasındaki kurallarınız
   etkilenmedi."
