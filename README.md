@@ -28,8 +28,8 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.1.0
-Paket sürümü: 0.11.1-beta
+Talimat sürümü: 1.2.0
+Paket sürümü: 0.12.0-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
 Kurulum yalnızca yetenek dosyalarını yazar. Instagram'da hiçbir şey
@@ -58,7 +58,7 @@ Bu adımda anahtar kullanılmaz.
 **Karşılaştır** (`ana.alt.yama`, sayı sayı):
 
 - `-beta` ekli bir sürüm, aynı numaranın eksiz hâlinden eskidir
-  (0.11.1-beta < 0.11.0).
+  (0.12.0-beta < 0.11.0).
 
 **Karar:**
 
@@ -80,7 +80,7 @@ Anahtarın kuralları:
 - Yalnızca aşağıdaki indirme komutunda kullan.
 - Olduğu gibi kullan; eksik veya hatalı görünüyorsa tamamlama,
   kullanıcıdan doğrusunu iste.
-- Hiçbir dosyaya, hafızaya, görev kaydına veya kullanıcı modeline yazma.
+- Hiçbir dosyaya, hafızaya veya görev kaydına yazma.
 - Mesajlarında, özetinde veya hata açıklamasında tekrar etme.
 - Depo adresine gömme; aşağıdaki komut anahtarı `.git` ayarlarına
   yazmadan geçici başlık olarak gönderir.
@@ -148,9 +148,9 @@ Eksik varsa kurma; neyin eksik olduğunu kullanıcıya söyle.
 
    Onay gelmezse eski klasörlere dokunma, ama iki sürümün yan yana
    çalışacağını kullanıcıya söyle.
-3. Kullanıcının hafızasına, kişi sayfalarına, görev kayıtlarına,
-   kullanıcı modeline ve `~/workspace/katip-instagram-sistemi/`
-   altındaki defter ve kayıtlara dokunma. Bunlar kullanıcının verisidir;
+3. Kullanıcının hafızasına, `~/USER.md` dosyasına, kişi sayfalarına,
+   görev kayıtlarına ve `~/workspace/katip-instagram-sistemi/` altındaki
+   defter ve kayıtlara dokunma. Bunlar kullanıcının verisidir;
    paket bunları değiştirmez.
 
 ## 4. Yetenekleri yerleştir
@@ -161,7 +161,7 @@ taşıyan eski klasörleri kaldır; böylece yeni sürümde silinmiş dosyalar
 geride kalmaz. Yedek alınamadıysa kaldırma ve kurulumu durdur.
 
 Sonra 9 yetenek klasörünü alt klasörleriyle (`basvurular/`, `sablonlar/`,
-`araclar/`, `testler/`) birlikte kopyala:
+`testler/`) birlikte kopyala:
 
 ```bash
 mkdir -p ~/workspace/custom-skills ~/workspace/katip
@@ -175,19 +175,11 @@ yeniden yazma, özetleme veya birleştirme.
 ## 5. Kurulumu doğrula
 
 1. `~/workspace/custom-skills/` altında 9 `katip-*` klasörünün ve
-   manifestonun "Dosyalar" listesindeki `katip-` ile başlayan 46
+   manifestonun "Dosyalar" listesindeki `katip-` ile başlayan 41
    dosyanın bulunduğunu kontrol et.
-2. Yardımcı araçlardan birini çalıştır:
-
-   ```bash
-   echo "Deneme metni." | python3 ~/workspace/custom-skills/katip-instagram-sistemi/araclar/metin_suresi.py
-   ```
-
-   Çalışmazsa kurulumu durdurma; araçların kullanılamayacağını
-   kullanıcıya söyle.
-3. Yetenek aramasında `katip-instagram-sistemi` yeteneğinin
+2. Yetenek aramasında `katip_instagram_sistemi` yeteneğinin
    bulunduğunu kontrol et.
-4. `~/workspace/katip-kurulum/` geçici klasörünü sil.
+3. `~/workspace/katip-kurulum/` geçici klasörünü sil.
 
 ## 6. Güncellemede zamanlanmış görevler
 
@@ -200,22 +192,23 @@ olmadan görevi değiştirme.
 
 Kısa bir mesajla şunları söyle:
 
-- Yeni kurulumda: "Kâtip 0.11.1-beta kuruldu; 9 yetenek hazır."
-  Güncellemede: "Kâtip X sürümünden 0.11.1-beta sürümüne güncellendi."
+- Yeni kurulumda: "Kâtip 0.12.0-beta kuruldu; 9 yetenek hazır."
+  Güncellemede: "Kâtip X sürümünden 0.12.0-beta sürümüne güncellendi."
 - Güncellemeyse: yedeğin yeri, silinen veya bırakılan eski yetenekler,
   güncellenen görevler.
-- Varsa sorunlar (araçlar çalışmadı, eksik dosya).
+- Varsa sorunlar (eksik dosya, bulunamayan yetenek).
 - Kullanım kılavuzu: `~/workspace/katip/KATIP-KULLANIM-KILAVUZU.md`
 - Örnek komutlar: `~/workspace/katip/KATIP-ORNEKLER.md`
 
 Kurulum bitince anahtarın artık gerekmediğini ve Katip'i aldığı kişinin
 onu iptal edeceğini tek cümleyle söyle.
 
-Yeni kurulumda veya kullanıcı modeli henüz yoksa tek soru sor:
+Yeni kurulumda veya Muse'un hafızasında Kâtip'in ilk kurulumunun
+tamamlandığı yazmıyorsa tek soru sor:
 "Kâtip'in sizi ve Instagram hesabınızı tanıması için ilk kuruluma
 başlayalım mı?" Kullanıcı evet derse `katip-instagram-sistemi`
 yeteneğinin "İlk kurulum" bölümünü 1. adımdan sırayla uygula.
 
-Güncellemede kullanıcı modeli varsa ilk kurulumu sorma. Yalnızca
+Güncellemede ilk kurulum daha önce tamamlandıysa onu sorma. Yalnızca
 "İlk kurulum" bölümünün 7. adımını (Kâtip güncellemeleri) kendi
 kurallarıyla uygula.
