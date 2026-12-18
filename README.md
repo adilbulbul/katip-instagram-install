@@ -18,6 +18,10 @@ yerleştirir ve ilk kuruluma başlamak isteyip istemediğinizi sorar.
 Instagram'da hiçbir şey göndermez veya değiştirmez. Katip zaten kuruluysa
 aynı cümle güncelleme yapar.
 
+Kurulum sırasında Muse, dışarıdan indirilen paket için bir güvenlik onayı
+sorabilir. Bu Muse'un genel bir önlemidir; anahtarı Katip'i aldığınız
+kişiden aldıysanız "Evet" deyin.
+
 Anahtar tek kurulum içindir; kurulumdan sonra iptal edilir. Yeni anahtar
 için Katip'i aldığınız kişiye yazın.
 
@@ -28,8 +32,8 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.4.0
-Paket sürümü: 0.12.0-beta
+Talimat sürümü: 1.4.1
+Paket sürümü: 0.12.1-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
 Kurulum yalnızca yetenek dosyalarını yazar. Instagram'da hiçbir şey
