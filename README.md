@@ -28,7 +28,7 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.2.0
+Talimat sürümü: 1.3.0
 Paket sürümü: 0.12.0-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
@@ -122,43 +122,12 @@ Açılan klasör `~/workspace/katip-kurulum/katip/` olur. İçinde
 
 Eksik varsa kurma; neyin eksik olduğunu kullanıcıya söyle.
 
-## 3. Mevcut kurulumu kontrol et
+## 3. Yetenekleri yerleştir
 
-0. adımdaki karara göre:
-
-**Yeni kurulumsa** 4. adıma geç.
-
-**Güncellemeyse:**
-
-1. Mevcut `katip-*` klasörlerinin tamamını
-   `~/workspace/katip-yedek/<YYYY-AA-GG>/` altına kopyala.
-2. Aşağıdaki eski yetenekler yeni pakette başka yetenekleri birleşerek
-   kaldırıldı. Varsa kullanıcıya listele ve silmek için onay iste:
-
-   | Eski yetenek | Yeni yeri |
-   | --- | --- |
-   | `katip-icerik-yonetmeni` | `katip-instagram-sistemi` |
-   | `katip-fikir-uretimi` | `katip-instagram-sistemi` |
-   | `katip-metin-yazarligi` | `katip-yazim` |
-   | `katip-dogal-dil` | `katip-yazim` |
-   | `katip-pazarlama-psikolojisi` | `katip-yazim` |
-   | `katip-kisa-video-metin-denetimi` | `katip-etki-mimarisi` |
-   | `katip-form-insan-tanima` | `katip-crm` |
-   | `katip-video-transkript` | `katip-instagram-analiz-plan` |
-
-   Onay gelmezse eski klasörlere dokunma, ama iki sürümün yan yana
-   çalışacağını kullanıcıya söyle.
-3. Kullanıcının hafızasına, `~/USER.md` dosyasına, kişi sayfalarına,
-   görev kayıtlarına ve `~/workspace/katip-instagram-sistemi/` altındaki
-   defter ve kayıtlara dokunma. Bunlar kullanıcının verisidir;
-   paket bunları değiştirmez.
-
-## 4. Yetenekleri yerleştir
-
-Güncellemeyse ve 3. adımdaki yedek tamamlandıysa önce
-`~/workspace/custom-skills/` altındaki, paketteki 9 klasörle aynı adı
-taşıyan eski klasörleri kaldır; böylece yeni sürümde silinmiş dosyalar
-geride kalmaz. Yedek alınamadıysa kaldırma ve kurulumu durdur.
+Güncellemeyse önce `~/workspace/custom-skills/` altındaki, paketteki 9
+klasörle aynı adı taşıyan klasörleri kaldır; böylece yeni sürümde
+silinmiş dosyalar geride kalmaz. Yedek alma: her sürüm paket deposunda
+durur.
 
 Sonra 9 yetenek klasörünü alt klasörleriyle (`basvurular/`, `sablonlar/`,
 `testler/`) birlikte kopyala:
@@ -169,10 +138,15 @@ cp -R ~/workspace/katip-kurulum/katip/katip-* ~/workspace/custom-skills/
 cp ~/workspace/katip-kurulum/katip/*.md ~/workspace/katip/
 ```
 
+Kullanıcının hafızasına, `~/USER.md` dosyasına, kişi sayfalarına, görev
+kayıtlarına ve `~/workspace/katip-instagram-sistemi/` altındaki defter ve
+kayıtlara dokunma. Bunlar kullanıcının verisidir; paket bunları
+değiştirmez.
+
 Dosya adlarını, klasör yapısını ve içeriği değiştirme. Yetenekleri
 yeniden yazma, özetleme veya birleştirme.
 
-## 5. Kurulumu doğrula
+## 4. Kurulumu doğrula
 
 1. `~/workspace/custom-skills/` altında 9 `katip-*` klasörünün ve
    manifestonun "Dosyalar" listesindeki `katip-` ile başlayan 41
@@ -181,21 +155,15 @@ yeniden yazma, özetleme veya birleştirme.
    bulunduğunu kontrol et.
 3. `~/workspace/katip-kurulum/` geçici klasörünü sil.
 
-## 6. Güncellemede zamanlanmış görevler
-
-Güncellemeyse kullanıcının mevcut zamanlanmış görevlerini oku. 3.
-adımdaki tabloda yer alan eski bir yetenek adını kullanan görev varsa
-kullanıcıya göster ve yeni adla güncellemek için onay iste. Onay
-olmadan görevi değiştirme.
-
-## 7. Kullanıcıya bildir
+## 5. Kullanıcıya bildir
 
 Kısa bir mesajla şunları söyle:
 
 - Yeni kurulumda: "Kâtip 0.12.0-beta kuruldu; 9 yetenek hazır."
   Güncellemede: "Kâtip X sürümünden 0.12.0-beta sürümüne güncellendi."
-- Güncellemeyse: yedeğin yeri, silinen veya bırakılan eski yetenekler,
-  güncellenen görevler.
+- Güncellemede: "Yetenek dosyalarında elle yaptığınız değişiklikler
+  varsa yeni sürümle değişti; Muse'un hafızasındaki kurallarınız
+  etkilenmedi."
 - Varsa sorunlar (eksik dosya, bulunamayan yetenek).
 - Kullanım kılavuzu: `~/workspace/katip/KATIP-KULLANIM-KILAVUZU.md`
 - Örnek komutlar: `~/workspace/katip/KATIP-ORNEKLER.md`
