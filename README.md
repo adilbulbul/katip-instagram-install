@@ -28,8 +28,8 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.0.1
-Paket sürümü: 0.11.0-beta
+Talimat sürümü: 1.1.0
+Paket sürümü: 0.11.1-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
 Kurulum yalnızca yetenek dosyalarını yazar. Instagram'da hiçbir şey
@@ -58,7 +58,7 @@ Bu adımda anahtar kullanılmaz.
 **Karşılaştır** (`ana.alt.yama`, sayı sayı):
 
 - `-beta` ekli bir sürüm, aynı numaranın eksiz hâlinden eskidir
-  (0.11.0-beta < 0.11.0).
+  (0.11.1-beta < 0.11.0).
 
 **Karar:**
 
@@ -99,8 +99,9 @@ Klonlama yapılamazsa dur ve nedenini anahtarı göstermeden söyle:
 - Erişim reddedildi: anahtar yanlış, süresi dolmuş veya iptal edilmiş;
   kullanıcı yeni anahtar istemeli.
 - `git` yok veya ağ kapalı: kullanıcı paketin zip hâlini sohbete
-  yüklerse onu `~/workspace/katip-kurulum/` altına açıp aynı adımlarla
-  devam et.
+  yüklerse onu `~/workspace/katip-kurulum/` altına aç. Açılan klasörün
+  adı `katip` değilse (örnek: `katip-instagram-main`) adını `katip` yap
+  ve aynı adımlarla devam et.
 
 Açılan klasör `~/workspace/katip-kurulum/katip/` olur. İçinde
 `KURULUM.md`, `MANIFESTO.md`, `KATIP-KULLANIM-KILAVUZU.md`,
@@ -154,9 +155,13 @@ Eksik varsa kurma; neyin eksik olduğunu kullanıcıya söyle.
 
 ## 4. Yetenekleri yerleştir
 
-9 yetenek klasörünü alt klasörleriyle (`basvurular/`, `sablonlar/`,
-`araclar/`, `testler/`) birlikte kopyala; aynı adlı klasör varsa
-üzerine yaz:
+Güncellemeyse ve 3. adımdaki yedek tamamlandıysa önce
+`~/workspace/custom-skills/` altındaki, paketteki 9 klasörle aynı adı
+taşıyan eski klasörleri kaldır; böylece yeni sürümde silinmiş dosyalar
+geride kalmaz. Yedek alınamadıysa kaldırma ve kurulumu durdur.
+
+Sonra 9 yetenek klasörünü alt klasörleriyle (`basvurular/`, `sablonlar/`,
+`araclar/`, `testler/`) birlikte kopyala:
 
 ```bash
 mkdir -p ~/workspace/custom-skills ~/workspace/katip
@@ -170,7 +175,7 @@ yeniden yazma, özetleme veya birleştirme.
 ## 5. Kurulumu doğrula
 
 1. `~/workspace/custom-skills/` altında 9 `katip-*` klasörünün ve
-   manifestonun "Dosyalar" listesindeki `katip-` ile başlayan 48
+   manifestonun "Dosyalar" listesindeki `katip-` ile başlayan 46
    dosyanın bulunduğunu kontrol et.
 2. Yardımcı araçlardan birini çalıştır:
 
@@ -195,8 +200,8 @@ olmadan görevi değiştirme.
 
 Kısa bir mesajla şunları söyle:
 
-- Yeni kurulumda: "Kâtip 0.11.0-beta kuruldu; 9 yetenek hazır."
-  Güncellemede: "Kâtip X sürümünden 0.11.0-beta sürümüne güncellendi."
+- Yeni kurulumda: "Kâtip 0.11.1-beta kuruldu; 9 yetenek hazır."
+  Güncellemede: "Kâtip X sürümünden 0.11.1-beta sürümüne güncellendi."
 - Güncellemeyse: yedeğin yeri, silinen veya bırakılan eski yetenekler,
   güncellenen görevler.
 - Varsa sorunlar (araçlar çalışmadı, eksik dosya).
@@ -206,7 +211,11 @@ Kısa bir mesajla şunları söyle:
 Kurulum bitince anahtarın artık gerekmediğini ve Katip'i aldığı kişinin
 onu iptal edeceğini tek cümleyle söyle.
 
-Sonra tek soru sor: "Kâtip'in sizi ve Instagram hesabınızı tanıması için
-ilk kuruluma başlayalım mı?" Kullanıcı evet derse
-`katip-instagram-sistemi` yeteneğinin "İlk kurulum" bölümünü
-1. adımdan sırayla uygula.
+Yeni kurulumda veya kullanıcı modeli henüz yoksa tek soru sor:
+"Kâtip'in sizi ve Instagram hesabınızı tanıması için ilk kuruluma
+başlayalım mı?" Kullanıcı evet derse `katip-instagram-sistemi`
+yeteneğinin "İlk kurulum" bölümünü 1. adımdan sırayla uygula.
+
+Güncellemede kullanıcı modeli varsa ilk kurulumu sorma. Yalnızca
+"İlk kurulum" bölümünün 7. adımını (Kâtip güncellemeleri) kendi
+kurallarıyla uygula.
