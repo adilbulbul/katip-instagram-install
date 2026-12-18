@@ -28,7 +28,7 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.0.0
+Talimat sürümü: 1.0.1
 Paket sürümü: 0.11.0-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
@@ -57,8 +57,6 @@ Bu adımda anahtar kullanılmaz.
 
 **Karşılaştır** (`ana.alt.yama`, sayı sayı):
 
-- 2.x ve 3.0.0, beta öncesi eski numaralandırmadır; her zaman yeni
-  sürümden eski sayılır.
 - `-beta` ekli bir sürüm, aynı numaranın eksiz hâlinden eskidir
   (0.11.0-beta < 0.11.0).
 
