@@ -32,8 +32,8 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.4.4
-Paket sürümü: 0.13.2-beta
+Talimat sürümü: 1.4.5
+Paket sürümü: 0.13.3-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
 Kurulum yalnızca yetenek dosyalarını yazar. Instagram'da hiçbir şey
