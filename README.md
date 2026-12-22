@@ -1,6 +1,6 @@
 # Kâtip Kurulumu
 
-Kâtip, Muse için Türkçe bir Instagram, yazım ve CRM yetenek paketidir.
+Kâtip, Muse için Türkçe bir Instagram, yazım, CRM ve wiki yetenek paketidir.
 Bu depo yalnızca kurulum talimatını içerir; paket gizli
 `adilbulbul/katip-instagram` deposundadır ve size verilen kişisel
 anahtarla indirilir.
@@ -10,13 +10,17 @@ anahtarla indirilir.
 Muse'da yeni bir sohbete şunu yazın:
 
 ```text
-https://github.com/adilbulbul/katip-instagram-install kur. Anahtarım: <size verilen anahtar>
+https://github.com/adilbulbul/katip-instagram-install kur
 ```
+
+Muse önce kurulu sürümü denetler. Kurulum veya güncelleme gerekiyorsa
+sizden erişim anahtarını ister; anahtarı gönderdiğinizde kurulum
+başlar. Kâtip zaten güncelse anahtar istemez.
 
 Kurulum birkaç dakika sürer. Muse paketi indirir, doğrular, yetenekleri
 yerleştirir ve ilk kuruluma başlamak isteyip istemediğinizi sorar.
-Instagram'da hiçbir şey göndermez veya değiştirmez. Katip zaten kuruluysa
-aynı cümle güncelleme yapar.
+Instagram'da hiçbir şey göndermez veya değiştirmez. Güncelleme için de
+aynı cümleyi yazmanız yeterli.
 
 Kurulum sırasında Muse, dışarıdan indirilen paket için bir güvenlik onayı
 sorabilir. Bu Muse'un genel bir önlemidir; anahtarı Katip'i aldığınız
@@ -32,8 +36,8 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.4.5
-Paket sürümü: 0.13.3-beta
+Talimat sürümü: 1.5.0
+Paket sürümü: 0.14.0-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
 Kurulum yalnızca yetenek dosyalarını yazar. Instagram'da hiçbir şey
@@ -75,9 +79,16 @@ Bu adımda anahtar kullanılmaz.
 
 ## 1. Depoyu indir
 
-Depo gizlidir. Kullanıcı kurulum mesajında kendisine verilen erişim
-anahtarını yazar (örnek: "... kur. Anahtarım: github_pat_..."). Anahtar
-yoksa dur ve kullanıcıdan Katip'i aldığı kişiden anahtar istemesini söyle.
+Depo gizlidir ve indirmek için kullanıcıya verilen erişim anahtarı
+gerekir. Anahtarı yalnızca 0. adım kurulum veya güncelleme gerektiğini
+söylediyse iste; sürüm aynıysa anahtar istemeden dur.
+
+- Kullanıcı anahtarı kurulum mesajında verdiyse onu kullan.
+- Vermediyse tek cümleyle iste ve bekle: "Kurulum için size verilen
+  erişim anahtarını gönderin." Anahtar gelince bu adımdan devam et;
+  kullanıcının yeniden "kur" demesine gerek yoktur.
+- Kullanıcının anahtarı yoksa dur ve Katip'i aldığı kişiden istemesini
+  söyle.
 
 Anahtarın kuralları:
 
@@ -100,8 +111,9 @@ unset KATIP_ANAHTAR
 
 Klonlama yapılamazsa dur ve nedenini anahtarı göstermeden söyle:
 
-- Erişim reddedildi: anahtar yanlış, süresi dolmuş veya iptal edilmiş;
-  kullanıcı yeni anahtar istemeli.
+- Erişim reddedildi: anahtar yanlış, süresi dolmuş veya iptal edilmiş.
+  Bunu söyle ve bir kez yeni anahtar iste; yeni anahtar da reddedilirse
+  dur ve kullanıcıdan Katip'i aldığı kişiye yazmasını iste.
 - `git` yok veya ağ kapalı: kullanıcı paketin zip hâlini sohbete
   yüklerse onu `~/workspace/katip-kurulum/` altına aç. Açılan klasörün
   adı `katip` değilse (örnek: `katip-instagram-main`) adını `katip` yap
@@ -154,8 +166,8 @@ cp ~/workspace/katip-kurulum/katip/*.md ~/workspace/katip/
 ```
 
 Kullanıcının hafızasına, `~/USER.md` dosyasına, kişi sayfalarına, görev
-kayıtlarına ve `~/workspace/katip-instagram-sistemi/` altındaki defter ve
-kayıtlara dokunma. Bunlar kullanıcının verisidir; paket bunları
+kayıtlarına, `~/workspace/katip-instagram-sistemi/` altındaki defter ve
+kayıtlara ve `~/workspace/katip-wiki/` klasörüne dokunma. Bunlar kullanıcının verisidir; paket bunları
 değiştirmez.
 
 Dosya adlarını, klasör yapısını ve içeriği değiştirme. Yetenekleri
