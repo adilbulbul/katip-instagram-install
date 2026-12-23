@@ -20,7 +20,10 @@ başlar. Kâtip zaten güncelse anahtar istemez.
 Kurulum birkaç dakika sürer. Muse paketi indirir, doğrular, yetenekleri
 yerleştirir ve ilk kuruluma başlamak isteyip istemediğinizi sorar.
 Instagram'da hiçbir şey göndermez veya değiştirmez. Güncelleme için de
-aynı cümleyi yazmanız yeterli.
+aynı cümleyi yazmanız yeterli. Verileriniz `~/workspace/katip-veri/`
+klasöründe durur ve güncellemede korunur. Eski bir sürümden
+güncelliyorsanız Muse verilerinizi bu klasöre bir kez taşımak için onay
+ister.
 
 Kurulum sırasında Muse, dışarıdan indirilen paket için bir güvenlik onayı
 sorabilir. Bu Muse'un genel bir önlemidir; anahtarı Katip'i aldığınız
@@ -36,8 +39,8 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.5.1
-Paket sürümü: 0.14.1-beta
+Talimat sürümü: 1.6.0
+Paket sürümü: 0.15.0-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
 Kurulum yalnızca yetenek dosyalarını yazar. Instagram'da hiçbir şey
@@ -165,28 +168,65 @@ cp -R ~/workspace/katip-kurulum/katip/katip-* ~/workspace/custom-skills/
 cp ~/workspace/katip-kurulum/katip/*.md ~/workspace/katip/
 ```
 
-Kullanıcının hafızasına, `~/USER.md` dosyasına, kişi sayfalarına, görev
-kayıtlarına, `~/workspace/katip-instagram-sistemi/` altındaki defter ve
-kayıtlara ve `~/workspace/katip-wiki/` klasörüne dokunma. Bunlar kullanıcının verisidir; paket bunları
-değiştirmez.
+`~/workspace/custom-skills/` altındaki `katip-*` klasörleri yetenektir ve
+her güncellemede yenilenir. `~/workspace/katip-veri/` kullanıcının
+verisidir ve korunur. Kullanıcının hafızasına, `~/USER.md` dosyasına,
+kişi sayfalarına, görev kayıtlarına ve `~/workspace/katip-veri/`
+klasörüne dokunma; tek istisna 4. adımdaki taşımadır.
 
 Dosya adlarını, klasör yapısını ve içeriği değiştirme. Yetenekleri
 yeniden yazma, özetleme veya birleştirme.
 
-## 4. Kurulumu doğrula
+## 4. Kullanıcı verisini taşı
+
+Kullanıcının bütün Kâtip verisi `~/workspace/katip-veri/` altında durur.
+Eski sürümler veriyi başka yerde tutuyordu. Manifestonun (kurulumda
+paketteki, sonradan `~/workspace/katip/MANIFESTO.md`) "Veri
+değişikliği" listesindeki her `eski-yol → yeni-yol` satırı için:
+
+1. Eski yol yoksa satırı atla. Hiçbir satırda eski yol yoksa bu adımı
+   atla; kullanıcıya bir şey sorma.
+2. Yeni yol varsa ve içinde dosya varsa birleştirme. O satırı taşıma ve
+   kullanıcıya iki klasörü de söyle.
+3. Taşınacak her klasörün dosya sayısını say. Eski yolu metin olarak
+   geçiren yerleri bul: `~/MEMORY.md`, `~/memory/people/` altındaki
+   sayfalar ve kullanıcının zamanlanmış görev talimatları.
+4. Hepsini tek mesajda göster ve tek onay iste: "Verileriniz yeni
+   klasöre taşınacak: … (N dosya) → …. Şu yerlerdeki eski yol da
+   güncellenecek: …. Taşıyayım mı?"
+5. Onay gelirse her klasörü `mv` ile taşı; önce `mkdir -p
+   ~/workspace/katip-veri`. Yeni yerde dosya sayısını yeniden say.
+   Sayı aynı değilse dur, hiçbir şeyi silme ve kullanıcıya iki sayıyı
+   söyle.
+6. Sayı aynıysa 3. maddede bulunan yerlerde yalnızca eski yolu yeni
+   yolla değiştir; başka bir şeye dokunma.
+7. Onay gelmezse hiçbir şeyi taşıma. Kullanıcıya verilerin eski yerde
+   kaldığını ve istediğinde "Kâtip verilerimi taşı" diyebileceğini söyle.
+
+Bu adım dışında kullanıcı verisine dokunma.
+
+## 5. Kurulumu doğrula
 
 1. Manifestonun "Yetenekler" listesindeki her klasörün ve "Dosyalar"
    listesindeki `katip-` ile başlayan her dosyanın
    `~/workspace/custom-skills/` altında bulunduğunu kontrol et.
 2. Yetenek aramasında `katip_instagram_sistemi` yeteneğinin
    bulunduğunu kontrol et.
-3. Güncellemede yeni manifestoda "Kaldırılan yetenekler" listesi doluysa
-   kullanıcının zamanlanmış görevlerini oku. Kaldırılan bir yeteneğin
-   adını kullanan görev varsa kullanıcıya göster ve yeni adla
-   güncellemek için onay iste. Onay olmadan görevi değiştirme.
+3. Güncellemede kullanıcının zamanlanmış görevlerini oku.
+   - Yeni manifestonun "Kaldırılan yetenekler" listesindeki bir adı
+     kullanan görev varsa kullanıcıya göster ve yeni adla güncellemek
+     için onay iste; yeni adı olmayan ("kaldırıldı") yetenekte görevi
+     olduğu gibi bırakmayı veya kaldırmayı sor.
+   - Görev talimatı F.O.R.M. veya kişi notunu Muse'un kişi sayfasına
+     (`~/memory/people/`) yazdırıyorsa, kişi başına ayrı takip görevi
+     açtırıyorsa veya manifestonun "Veri değişikliği" listesindeki eski
+     bir yolu kullanıyorsa kullanıcıya göster ve talimatı Katip CRM'e
+     (`~/workspace/katip-veri/crm/`) ya da yeni yola göre güncellemek
+     için onay iste.
+   - Onay olmadan görevi değiştirme.
 4. `~/workspace/katip-kurulum/` geçici klasörünü sil.
 
-## 5. Kullanıcıya bildir
+## 6. Kullanıcıya bildir
 
 Kısa bir mesajla şunları söyle:
 
@@ -197,6 +237,7 @@ Kısa bir mesajla şunları söyle:
 - Güncellemede: "Yetenek dosyalarında elle yaptığınız değişiklikler
   varsa yeni sürümle değişti; Muse'un hafızasındaki kurallarınız
   etkilenmedi."
+- 4. adımda veri taşındıysa nereden nereye ve kaç dosya taşındığı.
 - Varsa sorunlar (eksik dosya, bulunamayan yetenek).
 - Kullanım kılavuzu: `~/workspace/katip/KATIP-KULLANIM-KILAVUZU.md`
 - Örnek komutlar: `~/workspace/katip/KATIP-ORNEKLER.md`
@@ -207,9 +248,10 @@ onu iptal edeceğini tek cümleyle söyle.
 Yeni kurulumda veya Muse'un hafızasında Kâtip'in ilk kurulumunun
 tamamlandığı yazmıyorsa tek soru sor:
 "Kâtip'in sizi ve Instagram hesabınızı tanıması için ilk kuruluma
-başlayalım mı?" Kullanıcı evet derse `katip-instagram-sistemi`
-yeteneğinin "İlk kurulum" bölümünü 1. adımdan sırayla uygula.
+başlayalım mı?" Kullanıcı evet derse
+`~/workspace/custom-skills/katip-instagram-sistemi/basvurular/ilk-kurulum.md`
+dosyasını oku ve 1. adımdan sırayla uygula.
 
 Güncellemede ilk kurulum daha önce tamamlandıysa onu sorma. Yalnızca
-"İlk kurulum" bölümünün 7. adımını (Kâtip güncellemeleri) kendi
-kurallarıyla uygula.
+aynı dosyanın "7. Kâtip güncellemeleri" bölümünü kendi kurallarıyla
+uygula.
