@@ -1,6 +1,30 @@
 # Kâtip Kurulumu
 
-Kâtip, Muse için Türkçe bir Instagram, yazım, CRM ve wiki yetenek paketidir.
+**Instagram'da hiçbir aday unutulmaz, hiçbir mesaj robot gibi okunmaz.**
+
+Kâtip, Muse için hazırlanmış bir yetenek paketidir. Network marketing
+yapanlar, danışmanlar, eğitimciler ve ürün satanlar için Instagram'daki
+işi tek bir düzende toplar. Hangi ülkede çalışırsanız çalışın sizinle
+sizin dilinizde konuşur; gönderiyi kitlenizin, mesajı karşınızdaki
+kişinin dilinde yazar.
+
+- **Kişiye özel cevap.** Yorum ve mesajı yanıtlamadan önce kişiyi tanır,
+  ona uygun yaklaşımı seçer, metni sizin sesinizle yazar.
+- **Takip kendiliğinden yürür.** Adayı, müşteriyi ve ekip üyesini tanır.
+  Kimi ne zaman arayacağınızı günlük listede söyler, doğum günlerini
+  hatırlatır, pazartesi haftalık iş özeti verir.
+- **Baskısız satış.** Görüşmeden sonra sonucu sorar; "düşüneyim" diyen
+  kişiyi zorlamadan, kendi ritmiyle takip eder. Kazanç ve sonuç vaat
+  etmez.
+- **İkinci beyin.** Ürün bilginizi, eğitimlerinizi, görüşmelerinizi ve
+  içerik fikirlerinizi saklar. "Bu ürün kaç liraydı?" diye sorduğunuzda
+  kaynağıyla cevap verir; fiyat uydurmaz.
+- **Network marketing liderine destek.** Davet, sunum, itiraz, yeni
+  başlayanın ilk günleri ve ekip birebiri için hazırlık yapar.
+
+**Siz onaylamadan hiçbir şey gönderilmez.** Mesaj, yorum ve takip önce
+taslak olarak gelir; gönderim Muse'un onay ekranından geçer.
+
 Bu depo yalnızca kurulum talimatını içerir; paket gizli
 `adilbulbul/katip-instagram` deposundadır ve size verilen kişisel
 anahtarla indirilir.
