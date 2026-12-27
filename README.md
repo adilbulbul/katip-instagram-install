@@ -63,12 +63,14 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.6.10
-Paket sürümü: 0.18.1-beta
+Talimat sürümü: 1.6.11
+Paket sürümü: 0.19.0-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
 Kurulum yalnızca yetenek dosyalarını yazar. Instagram'da hiçbir şey
-göndermez, takip etmez, ayar değiştirmez ve zamanlanmış görev kurmaz.
+göndermez, takip etmez, ayar değiştirmez ve zamanlanmış görev kurmaz;
+haftalık bakım görevi ve hafıza yönlendirmesi kurulumdan sonra yalnızca
+kullanıcının cevabıyla yazılır.
 Pakette kurulum betiği yoktur; hiçbir kod çalıştırılmadan kopyalanır.
 
 ## 0. Sürümü denetle
@@ -196,7 +198,9 @@ cp ~/workspace/katip-kurulum/katip/*.md ~/workspace/katip/
 her güncellemede yenilenir. `~/workspace/katip-veri/` kullanıcının
 verisidir ve korunur. Kullanıcının hafızasına, `~/USER.md` dosyasına,
 kişi sayfalarına, görev kayıtlarına ve `~/workspace/katip-veri/`
-klasörüne dokunma; tek istisna 4. adımdaki taşımadır.
+klasörüne dokunma; tek istisnalar 4. adımdaki taşıma ve kullanıcının
+cevabıyla ilk kurulumun 8. bölümüdür (haftalık bakım ve hafıza
+yönlendirmesi).
 
 Dosya adlarını, klasör yapısını ve içeriği değiştirme. Yetenekleri
 yeniden yazma, özetleme veya birleştirme.
@@ -247,6 +251,9 @@ Bu adım dışında kullanıcı verisine dokunma.
      bir yolu kullanıyorsa kullanıcıya göster ve talimatı Katip CRM'e
      (`~/workspace/katip-veri/crm/`) ya da yeni yola göre güncellemek
      için onay iste.
+   - Görev talimatı haftalık bakım veya haftalık iş özeti yaptırıyorsa
+     ve "Kâtip haftalık bakım" görevi kuruluysa kullanıcıya göster, o
+     kısmı kaldırmak için onay iste (çift bakım olmasın).
    - Onay olmadan görevi değiştirme.
 4. `~/workspace/katip-kurulum/` geçici klasörünü sil.
 
@@ -277,5 +284,6 @@ başlayalım mı?" Kullanıcı evet derse
 dosyasını oku ve 1. adımdan sırayla uygula.
 
 Güncellemede ilk kurulum daha önce tamamlandıysa onu sorma. Yalnızca
-aynı dosyanın "7. Kâtip güncellemeleri" bölümünü kendi kurallarıyla
+aynı dosyanın "7. Kâtip güncellemeleri" ve "8. Güncellemeden sonra"
+bölümlerini kendi kurallarıyla
 uygula.
