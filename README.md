@@ -63,14 +63,16 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.6.16
-Paket sürümü: 0.22.0-beta
+Talimat sürümü: 1.6.17
+Paket sürümü: 0.22.1-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
 Kurulum yalnızca yetenek dosyalarını yazar. Instagram'da hiçbir şey
-göndermez, takip etmez, ayar değiştirmez ve zamanlanmış görev kurmaz;
-haftalık bakım görevi ve hafıza yönlendirmesi kurulumdan sonra yalnızca
-kullanıcının cevabıyla yazılır.
+göndermez, takip etmez, ayar değiştirmez ve zamanlanmış görev kurmaz.
+Yeni kullanıcıya ilk kuruluma başlanıp başlanmayacağı sorulur.
+Güncellemede ise ilk kurulumun "8. Güncellemeden sonra" bölümü
+kendiliğinden uygulanır: soruları kullanıcıya sorulur; görev ancak
+kullanıcı evet deyince kurulur veya değiştirilir.
 Pakette kurulum betiği yoktur; hiçbir kod çalıştırılmadan kopyalanır.
 
 ## 0. Sürümü denetle
@@ -199,9 +201,10 @@ cp ~/workspace/katip-kurulum/katip/*.md ~/workspace/katip/
 her güncellemede yenilenir. `~/workspace/katip-veri/` kullanıcının
 verisidir ve korunur. Kullanıcının hafızasına, `~/USER.md` dosyasına,
 kişi sayfalarına, görev kayıtlarına ve `~/workspace/katip-veri/`
-klasörüne dokunma; tek istisnalar 4. adımdaki taşıma ve kullanıcının
-cevabıyla ilk kurulumun 8. bölümüdür (haftalık bakım ve hafıza
-yönlendirmesi).
+klasörüne dokunma; tek istisnalar 4. adımdaki taşıma ve ilk kurulumun
+8. bölümüdür (haftalık bakım, hafıza yönlendirmesi, başlangıç yolu;
+görev ve kullanıcı modeli cevaptan sonra, kayıt satırları 8. bölümde
+yazdığı gibi).
 
 Dosya adlarını, klasör yapısını ve içeriği değiştirme. Yetenekleri
 yeniden yazma, özetleme veya birleştirme.
@@ -285,7 +288,10 @@ başlayalım mı?" Kullanıcı evet derse
 `~/workspace/custom-skills/katip-instagram-sistemi/basvurular/ilk-kurulum.md`
 dosyasını oku ve 1. adımdan sırayla uygula.
 
-Güncellemede ilk kurulum daha önce tamamlandıysa onu sorma. Yalnızca
-aynı dosyanın "7. Kâtip güncellemeleri" ve "8. Güncellemeden sonra"
-bölümlerini kendi kurallarıyla
-uygula.
+Güncellemede ilk kurulum daha önce tamamlandıysa onu sorma. Güncelleme
+mesajını yazmadan önce, kullanıcının bir şey demesini beklemeden
+`~/workspace/custom-skills/katip-instagram-sistemi/basvurular/ilk-kurulum.md`
+dosyasını oku; "7. Kâtip güncellemeleri" ve "8. Güncellemeden sonra"
+bölümlerini kendi kurallarıyla uygula. 8. bölümün soruları güncelleme
+mesajının sonunda sorulur; sorulacak bir şey yoksa bunu söylemen
+gerekmez.
