@@ -63,8 +63,8 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.6.11
-Paket sürümü: 0.19.0-beta
+Talimat sürümü: 1.6.12
+Paket sürümü: 0.20.0-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
 Kurulum yalnızca yetenek dosyalarını yazar. Instagram'da hiçbir şey
@@ -149,8 +149,9 @@ Klonlama yapılamazsa dur ve nedenini anahtarı göstermeden söyle:
   ve aynı adımlarla devam et.
 
 Açılan klasör `~/workspace/katip-kurulum/katip/` olur. İçinde
-`KURULUM.md`, `MANIFESTO.md`, `KATIP-KULLANIM-KILAVUZU.md`,
-`KATIP-ORNEKLER.md` ve `katip-` ile başlayan yetenek klasörleri bulunur.
+`KURULUM.md`, `MANIFESTO.md`, `KATIP-ILK-ADIMLAR.md`,
+`KATIP-KULLANIM-KILAVUZU.md`, `KATIP-ORNEKLER.md` ve `katip-` ile başlayan
+yetenek klasörleri bulunur.
 
 ## 2. Paketi doğrula
 
@@ -272,6 +273,7 @@ Kısa bir mesajla şunları söyle:
 - Varsa sorunlar (eksik dosya, bulunamayan yetenek).
 - Kullanım kılavuzu: `~/workspace/katip/KATIP-KULLANIM-KILAVUZU.md`
 - Örnek komutlar: `~/workspace/katip/KATIP-ORNEKLER.md`
+- İlk adımlar: `~/workspace/katip/KATIP-ILK-ADIMLAR.md` ("Neler yapabilirsin?" diye sorulabileceğini de söyle)
 
 Kurulum bitince anahtarın artık gerekmediğini ve Katip'i aldığı kişinin
 onu iptal edeceğini tek cümleyle söyle.
