@@ -63,12 +63,13 @@ için Katip'i aldığınız kişiye yazın.
 Kullanıcı bu depoyu verip "kur" dediğinde aşağıdaki adımları sırayla
 uygula. Bu depoyu klonlamana gerek yok; talimat bu sayfadır.
 
-Talimat sürümü: 1.6.23
-Paket sürümü: 0.25.0-beta
+Talimat sürümü: 1.6.24
+Paket sürümü: 0.26.0-beta
 Paket deposu: https://github.com/adilbulbul/katip-instagram (gizli)
 
 Kurulum yalnızca yetenek dosyalarını yazar. Instagram'da hiçbir şey
-göndermez, takip etmez, ayar değiştirmez ve zamanlanmış görev kurmaz.
+göndermez, takip etmez, ayar değiştirmez. Kurulum görev kurmaz; görevler
+kurulumdan sonra kullanıcının cevabıyla kurulur.
 Yeni kullanıcıya ilk kuruluma başlanıp başlanmayacağı sorulur.
 Güncellemede ise ilk kurulumun "8. Güncellemeden sonra" bölümü
 kendiliğinden uygulanır: soruları kullanıcıya sorulur; görev ancak
@@ -258,6 +259,10 @@ Bu adım dışında kullanıcı verisine dokunma.
    - Görev talimatı haftalık bakım veya haftalık iş özeti yaptırıyorsa
      ve "Kâtip haftalık bakım" görevi kuruluysa kullanıcıya göster, o
      kısmı kaldırmak için onay iste (çift bakım olmasın).
+   - Eski sabah ve gün sonu görevleri, "Kâtip ısıtma kontrolü" ve gelen
+     kutusunu okuyan Kâtip dışı görevler burada yalnızca listelenir;
+     Kâtip taramaya geçiş sorusu `ilk-kurulum.md` "8. Güncellemeden
+     sonra"dadır.
    - Onay olmadan görevi değiştirme.
 4. `~/workspace/katip-kurulum/` geçici klasörünü sil.
 
